@@ -1,0 +1,263 @@
+const STUDENTS = [
+  {
+    student_id: "PW/VSP/LENDI/IN/001",
+    name: "Burada Dhana Lakshmi",
+    father_name: "Burada Gangaraju",
+    college: "Lendi Institute of Engineering & Technology",
+    internship_domain: "Ethical Hacking",
+    start_date: "26 January 2026",
+    end_date: "26 March 2026"
+  },
+  {
+    student_id: "PW/VSP/LENDI/IN/027",
+    name: "Chelluri Lalitha Madhuri",
+    father_name: "Chelluri Srinivasa Rao",
+    college: "Lendi Institute of Engineering & Technology",
+    internship_domain: "AWS IoT Cloud Engineering",
+    start_date: "26 January 2026",
+    end_date: "26 March 2026"
+  },
+  {
+    student_id: "PW/VSP/LENDI/IN/002",
+    name: "Bonumahanti Kusuma",
+    father_name: "Bonumahanti Kumar Rao",
+    college: "Lendi Institute of Engineering & Technology",
+    internship_domain: "Ethical Hacking",
+    start_date: "26 January 2026",
+    end_date: "26 March 2026"
+  },
+  {
+    student_id: "PW/VSP/LENDI/IN/003",
+    name: "Boni Sudheer",
+    father_name: "Boni Siva",
+    college: "Lendi Institute of Engineering & Technology",
+    internship_domain: "Ethical Hacking",
+    start_date: "26 January 2026",
+    end_date: "26 March 2026"
+  },
+  {
+    student_id: "PW/VSP/LENDI/IN/004",
+    name: "Gantyada Lokesh",
+    father_name: "Gantyada Gowri Sankar Rao",
+    college: "Lendi Institute of Engineering & Technology",
+    internship_domain: "Ethical Hacking",
+    start_date: "26 January 2026",
+    end_date: "26 March 2026"
+  },
+  {
+    student_id: "PW/VSP/LENDI/IN/005",
+    name: "Althi Niharika",
+    father_name: "Althi Ramana",
+    college: "Lendi Institute of Engineering & Technology",
+    internship_domain: "Ethical Hacking",
+    start_date: "26 January 2026",
+    end_date: "26 March 2026"
+  },
+  {
+    student_id: "PW/VSP/LENDI/IN/006",
+    name: "Adatarao Sathish",
+    father_name: "Adatarao Venkata Ramana",
+    college: "Lendi Institute of Engineering & Technology",
+    internship_domain: "Ethical Hacking",
+    start_date: "26 January 2026",
+    end_date: "26 March 2026"
+  },
+  {
+    student_id: "PW/VSP/LENDI/IN/007",
+    name: "Dandu Amith Varma",
+    father_name: "Dandu Seetha Babu",
+    college: "Lendi Institute of Engineering & Technology",
+    internship_domain: "Ethical Hacking",
+    start_date: "26 January 2026",
+    end_date: "26 March 2026"
+  },
+  {
+    student_id: "PW/VSP/LENDI/IN/008",
+    name: "Dubbaka Dhanya",
+    father_name: "Dubbaka Appala Raju",
+    college: "Lendi Institute of Engineering & Technology",
+    internship_domain: "Ethical Hacking",
+    start_date: "26 January 2026",
+    end_date: "26 March 2026"
+  },
+  {
+    student_id: "PW/VSP/LENDI/IN/009",
+    name: "Kalyanpudi Katyayani Devi",
+    father_name: "Kalyanpudi Govind",
+    college: "Lendi Institute of Engineering & Technology",
+    internship_domain: "Ethical Hacking",
+    start_date: "26 January 2026",
+    end_date: "26 March 2026"
+  },
+  {
+    student_id: "PW/VSP/LENDI/IN/010",
+    name: "Arisetti Vybhava Lakshmi",
+    father_name: "Arisetti Srinivasa Rao",
+    college: "Lendi Institute of Engineering & Technology",
+    internship_domain: "Ethical Hacking",
+    start_date: "26 January 2026",
+    end_date: "26 March 2026"
+  },
+  {
+    student_id: "PW/VSP/LENDI/IN/011",
+    name: "Chevuri Sri Varshitha",
+    father_name: "Chevuri Ramesh Babu",
+    college: "Lendi Institute of Engineering & Technology",
+    internship_domain: "Ethical Hacking",
+    start_date: "26 January 2026",
+    end_date: "26 March 2026"
+  },
+  {
+    student_id: "PW/VSP/LENDI/IN/012",
+    name: "Dekkatha Mounika",
+    father_name: "Dekkatha Appala Guruvulu",
+    college: "Lendi Institute of Engineering & Technology",
+    internship_domain: "Ethical Hacking",
+    start_date: "26 January 2026",
+    end_date: "26 March 2026"
+  },
+  {
+    student_id: "PW/VSP/LENDI/IN/013",
+    name: "Gadi Ramya",
+    father_name: "Gadi Tirupathi Rao",
+    college: "Lendi Institute of Engineering & Technology",
+    internship_domain: "Ethical Hacking",
+    start_date: "26 January 2026",
+    end_date: "26 March 2026"
+  },
+  {
+    student_id: "PW/VSP/LENDI/IN/028",
+    name: "Gara Naga Sai Nareen",
+    father_name: "Gara Apparao",
+    college: "Lendi Institute of Engineering & Technology",
+    internship_domain: "Business Analytics and Data Visualization",
+    start_date: "26 January 2026",
+    end_date: "26 March 2026"
+  },
+  {
+    student_id: "PW/VSP/LENDI/IN/014",
+    name: "Gantlana Bharath Kumar",
+    father_name: "Gantlana Nageswara Rao",
+    college: "Lendi Institute of Engineering & Technology",
+    internship_domain: "Ethical Hacking",
+    start_date: "26 January 2026",
+    end_date: "26 March 2026"
+  },
+  {
+    student_id: "PW/VSP/LENDI/IN/015",
+    name: "Addepalli Mohith Sai Vikramaditya Varma",
+    father_name: "Addepalli Rama Raju",
+    college: "Lendi Institute of Engineering & Technology",
+    internship_domain: "Ethical Hacking",
+    start_date: "26 January 2026",
+    end_date: "26 March 2026"
+  },
+  {
+    student_id: "PW/VSP/LENDI/IN/029",
+    name: "Bulli Tim Kumar",
+    father_name: "Bulli Appala Naidu",
+    college: "Lendi Institute of Engineering & Technology",
+    internship_domain: "Google Data Analytics",
+    start_date: "26 January 2026",
+    end_date: "26 March 2026"
+  },
+  {
+    student_id: "PW/VSP/LENDI/IN/016",
+    name: "Dadi Mounika",
+    father_name: "Dadi Jayababu",
+    college: "Lendi Institute of Engineering & Technology",
+    internship_domain: "Ethical Hacking",
+    start_date: "26 January 2026",
+    end_date: "26 March 2026"
+  },
+  {
+    student_id: "PW/VSP/LENDI/IN/017",
+    name: "Gadipalli Bharathi",
+    father_name: "G. Appalanaidu",
+    college: "Lendi Institute of Engineering & Technology",
+    internship_domain: "Ethical Hacking",
+    start_date: "26 January 2026",
+    end_date: "26 March 2026"
+  },
+  {
+    student_id: "PW/VSP/LENDI/IN/018",
+    name: "Dondapathi Naresh",
+    father_name: "Donpathi Vasudeva Rao",
+    college: "Lendi Institute of Engineering & Technology",
+    internship_domain: "Ethical Hacking",
+    start_date: "26 January 2026",
+    end_date: "26 March 2026"
+  },
+  {
+    student_id: "PW/VSP/LENDI/IN/019",
+    name: "Amjuri Sandeep",
+    father_name: "Amjuri Rambabu",
+    college: "Lendi Institute of Engineering & Technology",
+    internship_domain: "Ethical Hacking",
+    start_date: "26 January 2026",
+    end_date: "26 March 2026"
+  },
+  {
+    student_id: "PW/VSP/LENDI/IN/020",
+    name: "B. Komal Kumar",
+    father_name: "B. Srinivasa Rao",
+    college: "Lendi Institute of Engineering & Technology",
+    internship_domain: "Ethical Hacking",
+    start_date: "26 January 2026",
+    end_date: "26 March 2026"
+  },
+  {
+    student_id: "PW/VSP/LENDI/IN/021",
+    name: "Ganivada Vamsi",
+    father_name: "G. Ramakrishna",
+    college: "Lendi Institute of Engineering & Technology",
+    internship_domain: "Ethical Hacking",
+    start_date: "26 January 2026",
+    end_date: "26 March 2026"
+  },
+  {
+    student_id: "PW/VSP/LENDI/IN/022",
+    name: "Gorusu Balaji",
+    father_name: "G. Jagadeeswarao",
+    college: "Lendi Institute of Engineering & Technology",
+    internship_domain: "Ethical Hacking",
+    start_date: "26 January 2026",
+    end_date: "26 March 2026"
+  },
+  {
+    student_id: "PW/VSP/LENDI/IN/023",
+    name: "Jahnavi Kuppiri",
+    father_name: "K. Lakshmi Prasanna Kumar",
+    college: "Lendi Institute of Engineering & Technology",
+    internship_domain: "Ethical Hacking",
+    start_date: "26 January 2026",
+    end_date: "26 March 2026"
+  },
+  {
+    student_id: "PW/VSP/LENDI/IN/024",
+    name: "Mailapilli Reethu",
+    father_name: "M. Lakshman Rao",
+    college: "Lendi Institute of Engineering & Technology",
+    internship_domain: "Ethical Hacking",
+    start_date: "26 January 2026",
+    end_date: "26 March 2026"
+  },
+  {
+    student_id: "PW/VSP/LENDI/IN/025",
+    name: "Kanduri V N Vyashnavi",
+    father_name: "K.V. Rama Prasad",
+    college: "Lendi Institute of Engineering & Technology",
+    internship_domain: "Ethical Hacking",
+    start_date: "26 January 2026",
+    end_date: "26 March 2026"
+  },
+  {
+    student_id: "PW/VSP/LENDI/IN/026",
+    name: "Kunisetti Hemanth",
+    father_name: "K. Srinivas Rao",
+    college: "Lendi Institute of Engineering & Technology",
+    internship_domain: "Ethical Hacking",
+    start_date: "26 January 2026",
+    end_date: "26 March 2026"
+  },
+];
